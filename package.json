@@ -1,0 +1,23 @@
+{
+  "name": "tadka-redis-ds-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Redis data structures demos for Desi Architect video",
+  "type": "module",
+  "scripts": {
+    "redis:up": "docker compose up -d",
+    "redis:down": "docker compose down",
+    "redis:cli": "docker compose exec redis redis-cli",
+    "seed": "node scripts/seed.mjs",
+    "demo:string": "node scripts/demo-string.mjs",
+    "demo:hash": "node scripts/demo-hash.mjs",
+    "demo:list": "node scripts/demo-list.mjs",
+    "demo:set": "node scripts/demo-set.mjs",
+    "demo:zset": "node scripts/demo-zset.mjs",
+    "demo:all": "node scripts/demo-all.mjs",
+    "flush": "node scripts/flush.mjs"
+  },
+  "dependencies": {
+    "ioredis": "^5.4.2"
+  }
+}
